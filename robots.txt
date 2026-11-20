@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Disallow: /translate-pdf/welcome/
+Disallow: /epub-read-aloud/welcome/
+
+Sitemap: https://wfj.pt/sitemap.xml
