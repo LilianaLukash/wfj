@@ -58,7 +58,19 @@
         foodiesKicker: "Web app",
         foodiesName: "Foodies",
         foodiesText: "Recipe app with search, filters, authentication, profiles and favorites — React, Node.js and PostgreSQL.",
-        foodiesAlt: "Homepage screenshot of the Foodies web application."
+        foodiesAlt: "Homepage screenshot of the Foodies web application.",
+        focusKicker: "Product website",
+        focusName: "Lianary Brain Focus",
+        focusText: "Product site for nicotine-free caffeine pouches: landing, ingredients, reviews, FAQ and Amazon checkout.",
+        focusAlt: "Homepage screenshot of the Lianary Brain Focus product website.",
+        amatematicaKicker: "Education platform",
+        amatematicaName: "AMatematica.online",
+        amatematicaText: "Exam prep for Matemática A: real national-exam questions, step-by-step explanations, adaptive practice and mock exams.",
+        amatematicaAlt: "Homepage screenshot of AMatematica.online.",
+        chromeExtKicker: "Chrome extension",
+        chromeExtName: "Exame Matemática A Daily",
+        chromeExtText: "Free Chrome extension with two daily exam questions, instant feedback and explanations — linked to AMatematica.online.",
+        chromeExtAlt: "Chrome Web Store page for Exame Matemática A Daily."
       },
       services: {
         eyebrow: "What we do",
@@ -267,7 +279,19 @@
         foodiesKicker: "Aplicação web",
         foodiesName: "Foodies",
         foodiesText: "Aplicação de receitas com pesquisa, filtros, autenticação, perfis e favoritos — React, Node.js e PostgreSQL.",
-        foodiesAlt: "Captura da homepage da aplicação Foodies."
+        foodiesAlt: "Captura da homepage da aplicação Foodies.",
+        focusKicker: "Website de produto",
+        focusName: "Lianary Brain Focus",
+        focusText: "Site de produto para pouches de cafeína sem nicotina: landing, ingredientes, reviews, FAQ e compra na Amazon.",
+        focusAlt: "Captura da homepage do website Lianary Brain Focus.",
+        amatematicaKicker: "Plataforma educativa",
+        amatematicaName: "AMatematica.online",
+        amatematicaText: "Preparação para o Exame Nacional de Matemática A: questões reais, explicações passo a passo, prática adaptativa e simulacros.",
+        amatematicaAlt: "Captura da homepage da AMatematica.online.",
+        chromeExtKicker: "Extensão Chrome",
+        chromeExtName: "Exame Matemática A Daily",
+        chromeExtText: "Extensão Chrome gratuita com dois exercícios diários, feedback imediato e explicações — ligada à AMatematica.online.",
+        chromeExtAlt: "Página na Chrome Web Store da Exame Matemática A Daily."
       },
       services: {
         eyebrow: "O que fazemos",
@@ -476,7 +500,19 @@
         foodiesKicker: "Вебзастосунок",
         foodiesName: "Foodies",
         foodiesText: "Застосунок із рецептами: пошук, фільтри, вхід в акаунт, профілі й обране. Стек — React, Node.js і PostgreSQL.",
-        foodiesAlt: "Скріншот головної сторінки застосунку Foodies."
+        foodiesAlt: "Скріншот головної сторінки застосунку Foodies.",
+        focusKicker: "Сайт продукту",
+        focusName: "Lianary Brain Focus",
+        focusText: "Сайт продукту для паучів з кофеїном без нікотину: лендинг, склад, відгуки, FAQ і покупка на Amazon.",
+        focusAlt: "Скріншот головної сторінки сайту Lianary Brain Focus.",
+        amatematicaKicker: "Освітня платформа",
+        amatematicaName: "AMatematica.online",
+        amatematicaText: "Підготовка до національного іспиту Matemática A: реальні завдання, пояснення крок за кроком, адаптивна практика та пробні іспити.",
+        amatematicaAlt: "Скріншот головної сторінки AMatematica.online.",
+        chromeExtKicker: "Розширення Chrome",
+        chromeExtName: "Exame Matemática A Daily",
+        chromeExtText: "Безкоштовне розширення Chrome з двома вправами на день, миттєвим фідбеком і поясненнями — пов’язане з AMatematica.online.",
+        chromeExtAlt: "Сторінка Chrome Web Store для Exame Matemática A Daily."
       },
       services: {
         eyebrow: "Чим ми займаємося",
@@ -685,7 +721,19 @@
         foodiesKicker: "Веб-приложение",
         foodiesName: "Foodies",
         foodiesText: "Приложение с рецептами: поиск, фильтры, вход в аккаунт, профили и избранное. Стек — React, Node.js и PostgreSQL.",
-        foodiesAlt: "Скриншот главной страницы приложения Foodies."
+        foodiesAlt: "Скриншот главной страницы приложения Foodies.",
+        focusKicker: "Сайт продукта",
+        focusName: "Lianary Brain Focus",
+        focusText: "Сайт продукта для паучей с кофеином без никотина: лендинг, состав, отзывы, FAQ и покупка на Amazon.",
+        focusAlt: "Скриншот главной страницы сайта Lianary Brain Focus.",
+        amatematicaKicker: "Образовательная платформа",
+        amatematicaName: "AMatematica.online",
+        amatematicaText: "Подготовка к национальному экзамену Matemática A: реальные задания, пошаговые объяснения, адаптивная практика и пробные экзамены.",
+        amatematicaAlt: "Скриншот главной страницы AMatematica.online.",
+        chromeExtKicker: "Расширение Chrome",
+        chromeExtName: "Exame Matemática A Daily",
+        chromeExtText: "Бесплатное расширение Chrome: два упражнения в день, мгновенная проверка и объяснения — связано с AMatematica.online.",
+        chromeExtAlt: "Страница Chrome Web Store для Exame Matemática A Daily."
       },
       services: {
         eyebrow: "Чем мы занимаемся",
